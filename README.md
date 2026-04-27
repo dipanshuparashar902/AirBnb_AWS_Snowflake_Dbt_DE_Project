@@ -350,6 +350,19 @@ This project is part of a data engineering portfolio demonstration.
    - Run `dbt run --full-refresh` to rebuild from scratch
    - Verify source data timestamps
 
+Screenshots
+Amazon S3 Bucket
+<img width="1512" height="786" alt="Amzn-S3-Buket_Sceenshot" src="https://github.com/user-attachments/assets/aa3eb5f7-c690-4c5e-b0af-7e531a3e1b04" />
+
+Snowflake layer Snapshots
+
+<img width="1512" height="786" alt="Snowflake MA1" src="https://github.com/user-attachments/assets/481fea45-024a-4d80-986e-66c113b93a1c" />
+
+<img width="1512" height="786" alt="SnowFlake MA2" src="https://github.com/user-attachments/assets/c56f99b8-f62c-471c-ba5d-9c2027f4e288" />
+
+
+
+
 ## 📊 Future Enhancements
 
 - [ ] Add data quality dashboards
